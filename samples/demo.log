@@ -1,0 +1,41 @@
+2026-12-01 09:00:12 INFO Starting service auth-gateway v2.4.1 (pid 4021)
+2026-12-01 09:00:12 INFO Loaded configuration from /etc/authg/config.yaml
+2026-12-01 09:00:13 INFO Listening on 0.0.0.0:8443
+2026-12-01 09:05:41 INFO Client connected 10.0.0.15:54122
+2026-12-01 09:05:44 INFO User authenticated user=ivanov src=10.0.0.15
+2026-12-01 09:12:03 WARNING Token nearing expiry user=petrov ttl=42s
+2026-12-01 09:12:05 ERROR Failed to validate token user=petrov reason=expired
+2026-12-01 09:31:20 INFO User authenticated user=sideekova src=10.0.0.31
+2026-12-01 10:02:11 DEBUG Session cache hit ratio 0.87 window=5m
+2026-12-01 10:14:58 WARNING Slow response time endpoint=/api/v2/users took=2.4s
+2026-12-01 10:45:02 ERROR Upstream timeout service=billing-gw endpoint=/invoices
+2026-12-01 11:03:33 INFO Health check passed db=primary latency=4ms
+2026-12-01 11:20:47 WARNING Connection pool utilization 82% db=primary
+2026-12-01 12:00:01 INFO Cron job started job=cleanup-sessions
+2026-12-01 12:00:09 INFO Cron job finished job=cleanup-sessions removed=1204
+2026-12-01 13:15:44 ERROR Invalid password attempt user=admin src=185.22.14.7
+2026-12-01 13:15:46 ERROR Invalid password attempt user=admin src=185.22.14.7
+2026-12-01 13:15:47 ERROR Invalid password attempt user=admin src=185.22.14.7
+2026-12-01 13:15:49 ERROR Invalid password attempt user=admin src=185.22.14.7
+2026-12-01 13:15:51 ERROR Invalid password attempt user=admin src=185.22.14.7
+2026-12-01 13:15:52 ERROR Invalid password attempt user=admin src=185.22.14.7
+2026-12-01 13:15:54 ERROR Invalid password attempt user=root src=185.22.14.7
+2026-12-01 13:15:55 ERROR Invalid password attempt user=root src=185.22.14.7
+2026-12-01 13:16:02 WARNING Brute-force suspicion raised src=185.22.14.7 attempts=8
+2026-12-01 13:16:05 INFO Source blocked src=185.22.14.7 duration=3600s
+2026-12-01 14:02:18 ERROR Database connection refused db=replica-2 host=10.20.30.4
+2026-12-01 14:02:20 ERROR Database connection refused db=replica-2 host=10.20.30.4
+2026-12-01 14:02:31 CRITICAL Connection pool exhausted db=primary waiting=214
+2026-12-01 14:03:02 ERROR Request failed endpoint=/api/v2/orders status=503
+2026-12-01 14:03:15 ERROR Request failed endpoint=/api/v2/orders status=503
+2026-12-01 14:03:40 ERROR Request failed endpoint=/api/v2/orders status=503
+2026-12-01 14:05:11 WARNING Replica lag exceeded threshold db=replica-2 lag=47s
+2026-12-01 14:12:26 INFO Failover initiated db=replica-2 -> 10.20.30.9
+2026-12-01 14:13:02 INFO Failover completed db=primary promoted=10.20.30.9
+2026-12-01 14:13:45 ERROR Request failed endpoint=/api/v2/orders status=503
+2026-12-01 14:20:00 INFO Queue drained pending=0 processed=15320
+2026-12-01 15:01:12 INFO Cache warmup finished entries=48210
+2026-12-01 16:44:37 WARNING Disk usage above 85% mount=/var
+2026-12-01 17:02:59 INFO Log rotation completed archive=/var/log/authg-20261201.gz
+2026-12-01 17:30:08 INFO User authenticated user=kuznecov src=10.0.0.44
+2026-12-01 18:00:00 INFO Daily summary: requests=15320 errors=14 warnings=6 uptime=99.95%
