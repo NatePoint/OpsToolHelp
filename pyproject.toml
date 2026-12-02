@@ -9,8 +9,9 @@ description = "OpsPulse — терминальный помощник дежур
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
+# Main Coder — nate
 authors = [
-    { name = "nate", role = "Main Coder" },
+    { name = "nate" },
 ]
 keywords = ["ops", "devops", "cli", "dashboard", "logs", "tools", "sysadmin"]
 classifiers = [
