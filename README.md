@@ -7,6 +7,8 @@
 системный дашборд · анализ логов · проверка портов · генератор паролей · симулятор взлома
 
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue?logo=python&logoColor=white)
+![Релиз](https://img.shields.io/github/v/release/NatePoint/OpsToolHelp)
+![Скачиваний](https://img.shields.io/github/downloads/NatePoint/OpsToolHelp/total)
 ![Зависимости](https://img.shields.io/badge/зависимости-ноль-brightgreen)
 ![Лицензия](https://img.shields.io/badge/лицензия-MIT-lightgrey)
 
@@ -175,6 +177,15 @@ python3 -m unittest discover -s tests -v
 **— Работает ли на macOS/Windows?**
 CLI — везде. Дашборд и топ-процессы используют `/proc` (Linux); на других
 системах показывается всё, что можно собрать без `/proc`, остальное — «н/д».
+
+## Релизы
+
+Актуальная версия — [v1.0.0](https://github.com/NatePoint/OpsToolHelp/releases/tag/v1.0.0).
+Со страницы релиза можно скачать архив с исходниками, а можно поставить пакетом:
+
+```bash
+pip install git+https://github.com/NatePoint/OpsToolHelp.git
+```
 
 ## Лицензия
 
